@@ -1,4 +1,3 @@
-import { useState } from 'react'
 import './App.css'
 import frame from "./assets/Frame 35.png"
 import com from "./assets/com.png"
@@ -12,7 +11,6 @@ import logo5 from "./assets/Logo (9).svg"
 import logo6 from "./assets/Logo (10).svg"
 
 function App() {
-  const [count, setCount] = useState(0)
 
   return (
     <div>
